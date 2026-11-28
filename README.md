@@ -1,33 +1,50 @@
+
 # Hi, I'm codecrafter-dev0 👋
 
-## 🛡️ Cybersecurity Professional
+## 🛡️ Cybersecurity | Network Security | Penetration Testing
 
-I'm a penetration testing specialist focused on identifying vulnerabilities, assessing security controls, and improving application and infrastructure security.
+I focus on cybersecurity, network security, and penetration testing, with an interest in identifying security weaknesses, understanding attack surfaces, and strengthening digital systems.
 
-## 🔍 Areas of Expertise
+---
+
+### 🔍 Areas of Interest
 
 - Penetration Testing
 - Vulnerability Assessment
 - Web Application Security
 - Network Security
-- Security Testing
-- Risk Identification
+- Security Research
+- Risk Assessment
 
-## 🛠️ Toolkit
+### 🛠️ Technical Toolkit
 
-- Burp Suite
-- Metasploit
-- Nmap
-- OWASP ZAP
-- Kali Linux
-- Wireshark
-- Bash
-- Python
+| Category | Tools & Technologies |
+|---|---|
+| Security Testing | Burp Suite, OWASP ZAP |
+| Network Analysis | Nmap, Wireshark |
+| Security Frameworks | Metasploit |
+| Operating Systems | Kali Linux, Linux |
+| Programming & Scripting | Python, Bash |
 
-## 🎯 Mission
+### 🎯 Mission
 
-Building practical skills, discovering security weaknesses responsibly, and helping create safer digital systems.
+Continuously learning, exploring security technologies, 
+building practical projects, and contributing to a more secure digital environment.
 
-## ⚠️ Ethical Standards
+### 📚 Current Focus
 
-I support responsible disclosure and conduct security testing only with proper authorization.
+- Web Application Security
+- Network Protocols
+- Linux & System Security
+- Vulnerability Research
+- Security Automation
+
+### ⚖️ Ethical Standards
+
+Security testing is conducted only within authorized environments.
+I value responsible disclosure, ethical research, and continuous learning.
+
+---
+
+> Security is not a product, but a process.
+
