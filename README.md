@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm codecrafter-dev0 👋
 
-<!--
-**codecrafter-dev0/codecrafter-dev0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛡️ Cybersecurity Professional
 
-Here are some ideas to get you started:
+I'm a penetration testing specialist focused on identifying vulnerabilities, assessing security controls, and improving application and infrastructure security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Areas of Expertise
+
+- Penetration Testing
+- Vulnerability Assessment
+- Web Application Security
+- Network Security
+- Security Testing
+- Risk Identification
+
+## 🛠️ Toolkit
+
+- Burp Suite
+- Metasploit
+- Nmap
+- OWASP ZAP
+- Kali Linux
+- Wireshark
+- Bash
+- Python
+
+## 🎯 Mission
+
+Building practical skills, discovering security weaknesses responsibly, and helping create safer digital systems.
+
+## ⚠️ Ethical Standards
+
+I support responsible disclosure and conduct security testing only with proper authorization.
